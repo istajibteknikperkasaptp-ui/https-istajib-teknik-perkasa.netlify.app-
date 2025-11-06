@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="100%" height="100%" fill="#031023"/>
+  <g transform="translate(30,30)">
+    <rect x="0" y="0" width="540" height="340" rx="10" fill="#071428" stroke="#0b2548"/>
+    <text x="270" y="180" font-size="28" font-family="Arial" fill="#9fb8ff" text-anchor="middle">Dokumentasi Proyek 6</text>
+    <rect x="60" y="220" width="120" height="12" rx="6" fill="#f97316"/>
+    <rect x="420" y="220" width="80" height="12" rx="6" fill="#1e3a8a"/>
+  </g>
+</svg>
